@@ -1,4 +1,4 @@
-# Kedhar Kota · A curious mind, at work.
+# Kota Kedhar Nadh · A curious mind, at work.
 
 My personal space for AI, data science, research, and the questions behind the work.
 
