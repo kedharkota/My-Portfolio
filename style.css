@@ -32,3 +32,7 @@ html[data-theme=evening]{--paper:#202c2a;--surface:#293833;--ink:#f1eee4;--muted
 .project-exhibition{overflow-anchor:none}.showcase-probe .showcase-copy{animation:none!important}
 @media(max-width:899px){.project-showcase{grid-template-rows:310px minmax(0,1fr)}.showcase-visual{height:310px;min-height:310px}}
 @media(max-width:560px){.project-showcase{grid-template-rows:245px minmax(0,1fr)}.showcase-visual{height:245px;min-height:245px}}
+
+/* Full-name typography */
+.welcome-copy h1{font-size:clamp(62px,6.5vw,110px)}.welcome-nav .signature{font-size:clamp(20px,2.2vw,32px);letter-spacing:-.045em;max-width:280px}.welcome-nav .nav-note{margin-left:12px}.postcard>i{font-size:clamp(15px,1.5vw,21px)}
+@media(max-width:560px){.welcome-copy h1{font-size:clamp(48px,11vw,64px)}.welcome-nav .signature{font-size:20px;max-width:130px;line-height:1.15}.sidebar-intro strong{display:block;line-height:1.3}}
