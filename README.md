@@ -1,64 +1,45 @@
-# Kota Kedharnadh · Interactive Portfolio
+# Kedhar Kota · A curious mind, at work.
 
-AI, data science, quantum machine learning, and robotics — presented through an interactive, responsive portfolio.
+My personal space for AI, data science, research, and the questions behind the work.
 
-**HTML · CSS · JavaScript · Canvas 2D with 3D projection**
+[Visit my portfolio](https://kedharkota.github.io/My-Portfolio/) · [Projects](https://kedharkota.github.io/My-Portfolio/#work) · [Research](https://kedharkota.github.io/My-Portfolio/#research) · [LinkedIn](https://www.linkedin.com/in/kedharkota/)
 
-[Open the live portfolio](https://kedharkota.github.io/My-Portfolio/) · [Projects](https://kedharkota.github.io/My-Portfolio/#projects) · [Research](https://kedharkota.github.io/My-Portfolio/#research)
+![The portfolio welcome, with a sculptural ribbon and a personal introduction](portfolio-preview.jpg)
 
-[![Documentation checks](https://github.com/kedharkota/My-Portfolio/actions/workflows/docs.yml/badge.svg?branch=main)](https://github.com/kedharkota/My-Portfolio/actions/workflows/docs.yml)
+## Explore
 
-![Redesigned portfolio rendered in a desktop browser](portfolio-preview.jpg)
-
-## The experience
-
-- An interactive particle sphere and inclined orbital rings, projected in three dimensions and responsive to pointer movement.
-- Floating icons, subtle project-card tilt, scroll reveals, and a reading progress indicator.
-- Light/dark mode, Lime/Violet/Ice accents, and an ambient-motion toggle. Preferences persist on the visitor's device.
-- Eight existing project entries with category filters, desktop grid/list views, and keyboard-accessible project dialogs.
-- Profile tabs, a multidisciplinary skills section, IEEE publication links, and an education timeline.
-- Responsive mobile navigation, keyboard focus states, and reduced-motion support.
-- Email and WhatsApp contact actions that prepare a message in the visitor's chosen app.
+- A personal welcome with an interactive, canvas-rendered 3D ribbon.
+- Six distinct sections: introduction, selected work, research, toolkit, journey, and contact.
+- Fourteen linked project repositories, with a focused project exhibition, filters, search, and source evidence.
+- Two IEEE publications, alongside supporting project material.
+- Daylight and evening themes, a motion toggle, keyboard navigation, and responsive layouts.
+- Project selection updates in place, without jumping down the page.
 
 ## Run locally
 
-No package installation or build step is required. Serve the repository with Python 3:
+No dependencies or build step. Serve the repository using Python 3:
 
-```bash
+```sh
 python -m http.server 8000
 ```
 
-Open http://localhost:8000. The page loads directly into the portfolio. Google Fonts is optional; local font fallbacks are provided. The page has no runtime JavaScript framework or external icon dependency.
+Open http://localhost:8000. An HTTP server is required because project data is loaded from JSON. Google Fonts has local font fallbacks.
 
-## Repository guide
+## Source guide
 
 | File | Purpose |
 | --- | --- |
-| [index.html](index.html) | Complete page, embedded styles, JavaScript, and original portfolio content. |
-| [portfolio-preview.jpg](portfolio-preview.jpg) | Browser screenshot of the redesigned desktop experience. |
-| [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md) | Verification scope and visual provenance. |
-| [tools/check_docs.py](tools/check_docs.py) | Local documentation link and image-header checker. |
+| [index.html](index.html) | Welcome, section structure, and accessible navigation |
+| [style.css](style.css) | Responsive layout, themes, and motion |
+| [app.js](app.js) | Canvas sculpture, project exhibition, dialogs, and controls |
+| [data.json](data.json) | Project descriptions, GitHub links, and evidence notes |
+| [assets/Selected-ML-Projects.pdf](assets/Selected-ML-Projects.pdf) | Short project brief |
+| [portfolio-preview.jpg](portfolio-preview.jpg) | Browser screenshot of the current design |
 
-## Content and verification
+## Evidence and verification
 
-The redesign preserves the author's existing profile information, eight project entries, education records, research links, grades, and contact details. Research and achievement statements are author-provided; the visual redesign does not independently verify them.
+Project figures come from the original repository archives. Decorative illustrations represent domains and are not model outputs. Performance statements retain their source limitations; this website does not independently reproduce model benchmarks. See [verification notes](docs/REPRODUCIBILITY.md).
 
-Desktop and phone layouts were inspected in a browser. Theme/accent persistence, the motion toggle, project filters, grid/list views, project dialogs, profile tabs, and mobile navigation were exercised. The orbital scene is a generative illustration, and project diagrams are concept visuals rather than screenshots or measured experiment results.
+The current design was checked on desktop and phone layouts, including section navigation, search, filters, dialogs, keyboard controls, and project selection without page jumps.
 
-The contact form does not use a server or store submissions. Email opens the visitor's email client; WhatsApp opens a prepared chat. The visitor completes sending in that app.
-
-## Documentation checks
-
-```bash
-python tools/check_docs.py
-```
-
-The checker validates local documentation links and image headers. It does not assess the underlying project models or certify research outcomes.
-
-## Explore more work
-
-- [All repositories](https://github.com/kedharkota?tab=repositories)
-- [Video Deepfake Detection](https://github.com/kedharkota/AI-deep-fake-detection)
-- [Gesture-Controlled Drone Simulation](https://github.com/kedharkota/Gesture-Controlled-Drone-)
-
-[GitHub](https://github.com/kedharkota) · [LinkedIn](https://www.linkedin.com/in/kedharkota)
+[GitHub](https://github.com/kedharkota) · [LinkedIn](https://www.linkedin.com/in/kedharkota/) · [Email](mailto:kedharkota@gmail.com)
